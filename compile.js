@@ -7,4 +7,3 @@ const inboxPath = path.join(__dirname, 'contracts', 'Inbox.sol');
 const source = fs.readFileSync(inboxPath, 'utf-8');
 
 module.exports = solc.compile(source, 1).contracts[':Inbox'];
-// console.log(inboxPath);
