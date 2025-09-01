@@ -29,9 +29,9 @@ describe('Inbox', () => {
   });
 
   it('sets the message', async () => {
-    await inbox.methods.setMessage('bye').send({ from: accounts[0] });
+    await inbox.methods.setMessage('Bye there!').send({ from: accounts[0] });
     const message = await inbox.methods.message().call();
-    assert.equal(message, 'bye');
+    assert.equal(message, 'Bye there!');
   });
 });
 
